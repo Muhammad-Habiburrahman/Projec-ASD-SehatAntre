@@ -1,0 +1,6 @@
+﻿No;Kode Obat;Nama Obat;Kategori;Stok;Satuan;Status Stok
+1;OBT01;Paracetamol 500mg;Analgesik;120;Tablet;Aman
+2;OBT02;Amoxicillin 500mg;Antibiotik;18;Kapsul;Menipis
+3;OBT03;Amlodipine 5mg;Antihipertensi;12;Tablet;Menipis
+4;OBT04;Oralit Sachet;Elektrolit;45;Sachet;Aman
+5;OBT05;Salbutamol Inhaler;Bronkodilator;8;Botol;Menipis
